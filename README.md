@@ -23,7 +23,7 @@ A fully-featured, keyboard-driven clipboard history manager that runs inside you
 ## Install
 
 ```bash
-git clone https://github.com/you/clipd
+git clone git@github.com:amanjhurani/Maccy-CLI.git
 cd clipd
 make install
 ```
