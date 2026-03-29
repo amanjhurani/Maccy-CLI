@@ -25,6 +25,7 @@ A fully-featured, keyboard-driven clipboard history manager that runs inside you
 ```bash
 git clone git@github.com:amanjhurani/Maccy-CLI.git
 cd clipd
+sudo chown $(whoami) /usr/local/bin
 make install
 ```
 
